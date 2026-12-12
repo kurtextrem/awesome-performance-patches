@@ -121,6 +121,7 @@ Patches focused on JavaScript performance improvements. Guides:
 - [react](https://github.com/react/react/pull/37086) - `Error.stackTraceLimit = 10` to make throwing `Error` cheaper/faster to run
 - [cometkim/unicode-segmenter](https://github.com/cometkim/unicode-segmenter/pull/144) - micro-optimization for the various v8 compilers (turbofan, meglev)
 - [oxc-project/oxc](https://github.com/oxc-project/oxc/pull/27816) - prefer `Object.create` over `__proto__`
+- [nodejs](https://github.com/nodejs/undici/pull/6366) - avoid `Object.defineProperty(target, "name", ...)` (use Rolldown instead of esbuild)
 
 ### Blog Posts with Code 📖
 
